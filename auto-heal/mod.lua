@@ -1,0 +1,36 @@
+return {
+    id = 'auto-heal',
+    name = 'Auto Heal',
+    version = '1.0',
+    author = 'Custom',
+    description = 'Automatically drinks a health potion when hero HP drops below 30%.',
+    settings = {
+        {
+            id = 'enabled',
+            type = 'bool',
+            label = 'Enabled',
+            default = true,
+            tooltip = 'Automatically drink a health potion when HP is low.',
+        },
+        {
+            id = 'threshold',
+            type = 'number',
+            label = 'HP Threshold (%)',
+            min = 5,
+            max = 95,
+            step = 5,
+            default = 30,
+            tooltip = 'Drink a health potion when HP drops below this percentage.',
+        },
+        {
+            id = 'cooldown',
+            type = 'number',
+            label = 'Cooldown (seconds)',
+            min = 0.5,
+            max = 10,
+            step = 0.5,
+            default = 2,
+            tooltip = 'Minimum delay between automatic potion uses.',
+        },
+    },
+}

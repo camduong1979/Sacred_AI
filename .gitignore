@@ -1,0 +1,22 @@
+# Python virtual environments & bytecode
+tools/sacred-ai-brain/venv/
+venv/
+.venv/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Guide runtime cache
+tools/sacred-ai-brain/guides/.cache/
+
+# SacredGear & Mod Manager runtime state
+gear_layout.json
+gear_mods.json
+gear_realm.txt
+sacred-mod-manager.json
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
