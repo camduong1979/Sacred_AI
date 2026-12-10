@@ -20,3 +20,9 @@ sacred-mod-manager.json
 *.log
 .DS_Store
 Thumbs.db
+
+# Rust build artifacts (keep Cargo.lock tracked for binary reproducibility)
+**/target/
+target/
+**/*.rs.bk
+*.pdb
