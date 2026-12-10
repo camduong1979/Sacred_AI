@@ -2,15 +2,20 @@
 return {
     id = 'sacred-ai',
     name = 'Sacred AI Co-pilot',
-    version = '0.4.0',
+    version = '0.5.0',
     author = 'Custom',
-    description = 'AI Co-pilot using a local LLM via Named Pipe (M4: Build Guide & Smart Looting).',
+    description = 'Smart Hybrid AI Co-pilot (Auto-Discovery, Kite, Gear-Loot, Stance, Multi-Potion, Party).',
     pipes = { 'sacred_ai' },
     keys = {
         {
             id = 'toggle',
             label = 'Toggle AI Co-pilot',
             default = 'f9',
+        },
+        {
+            id = 'stance',
+            label = 'Cycle AI Stance',
+            default = 'f10',
         },
     },
     settings = {
@@ -31,7 +36,7 @@ return {
             min = 0.15,
             max = 2.0,
             step = 0.05,
-            default = 0.4,
+            default = 0.25,
             tooltip = 'Snapshot interval (in seconds) while in COMBAT mode.',
         },
         {
@@ -137,6 +142,34 @@ return {
             step = 1,
             default = 6,
             tooltip = 'Maximum number of ground items included in each LOOT snapshot.',
+        },
+        {
+            id = 'prepull_buff_enabled',
+            type = 'bool',
+            label = 'Pre-Pull Buffs (IDLE)',
+            default = true,
+            tooltip = 'Allow casting prepull=true buffs while standing IDLE out of combat.',
+        },
+        {
+            id = 'multi_potion_enabled',
+            type = 'bool',
+            label = 'Multi-Potion (Antidote / Concentration)',
+            default = true,
+            tooltip = 'Allow AI to drink Antidote or Concentration potions automatically.',
+        },
+        {
+            id = 'weapon_switch_enabled',
+            type = 'bool',
+            label = 'Weapon Slot Switching',
+            default = false,
+            tooltip = 'Allow AI to switch weapon slots (1-5) when configured in guide.',
+        },
+        {
+            id = 'party_support_enabled',
+            type = 'bool',
+            label = 'Party / Companion Co-pilot',
+            default = true,
+            tooltip = 'Auto-heal and auto-revive party companions in single player.',
         },
     },
 }

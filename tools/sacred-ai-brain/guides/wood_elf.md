@@ -1,17 +1,26 @@
 # Wood Elf (Ranged Bow & Mobility)
 
 ## [Buffs]
-- Quick as a Flash
+- Quick as a Flash | score=100 | prepull=true | desc=Self buff +attack & move speed
 
 ## [Rotation]
-1. Multiple Shot | enemies>=2
-2. Penetrating Arrow
-3. Hard Hit
-4. Call of the Ancestors
+1. Call of the Ancestors | score=180 | desc=Summon/utility combat art
+2. Thorn Bush | score=140 | fast=true | desc=Ranged area thorn trap
+3. Multiple Shot | score=160 | min_enemies=2 | desc=Multi-arrow volley
+4. Penetrating Arrow | score=130 | desc=High-pierce single shot
+
+## [Kite]
+- enabled=true | min_dist=160 | step=150 | duration=0.45 | cooldown=0.90
+
+## [Loot]
+- min_quality=3 | equip_upgrade=true
+- Pickup gold, quest items, potions, runes, rare+ gear, or magic bow/ring upgrades.
+
+## [Potions]
+- concentration_on_boss=true | concentration_min_enemies=4 | antidote_enabled=true
 
 ## [Ignore]
 - Companion
 
 ## [Playbook]
-Bật sẵn Quick as a Flash để tối đa hóa tốc độ di chuyển (hit & run) và tốc độ bắn; Ưu tiên xả Multiple Shot khi có từ 2 mục tiêu trở lên, Xoay tua Penetrating Arrow để xuyên táo theo hàng dọc, dùng Hard Hit hoặc bắn thường để duy trì sát thương khi các chiêu chính đang hồi, và gọi Call of the Ancestors khi gặp đám quái đông hoặc mục tiêu né đòn cao.
-
+Cast Call of the Ancestors, spam Thorn Bush, focus casters/ranged, and kite nearby melee enemies.
