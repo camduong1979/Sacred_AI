@@ -1,0 +1,23 @@
+================================================================================
+Sacred Gear Attack Benchmark | Hero: woodelf | Updated: 2026-12-06 00:12:58 | Runs: 1
+================================================================================
+
+COMPARISON SUMMARY TABLE:
+Run | Mode           | Dur(s) | Swings | AvgSwing(ms) | AvgIdleWait(ms) | AvgIdleGap(ms) | AvgOrdLag(ms) | AvgCycle(ms) | Swings/s | Volleys | AvgVolDt(ms) | Volleys/s | RawHits | Orders
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#1  | HOLD_LMB       |   6.44 |      0 |          0.0 |             0.0 |            0.0 |           0.0 |          0.0 |     0.00 |       0 |          0.0 |      0.00 |       0 |      0
+
+--------------------------------------------------------------------------------
+RUN #1 | Mode=HOLD_LMB | Hero=woodelf | Started=2026-12-06 00:12:52 | Stop=session.stop | Dur=6.44s | AvgFPS=57.1
+  Swing Duration       n=0    avg=    0.0ms  min=    0.0ms  max=    0.0ms
+  Idle Before Order    n=0    avg=    0.0ms  min=    0.0ms  max=    0.0ms
+  Idle Gap (Atk->Atk)  n=0    avg=    0.0ms  min=    0.0ms  max=    0.0ms
+  Order -> Attack Lag  n=0    avg=    0.0ms  min=    0.0ms  max=    0.0ms
+  Order Interval       n=0    avg=    0.0ms  min=    0.0ms  max=    0.0ms
+  Full Attack Cycle    n=0    avg=    0.0ms  min=    0.0ms  max=    0.0ms
+  Damage Volley Dt     n=0    avg=    0.0ms  min=    0.0ms  max=    0.0ms
+  Event Trace (3 lines):
+    [+  0.000s] === START RUN #1 mode=HOLD_LMB class=woodelf radius=500 frame_cd=0.04 tick_cd=0.20 ===
+    [+  0.001s] STATE none(-1,-1) -> idle(0,0)
+    [+  6.442s] === STOP RUN #1 reason=session.stop dur=6.44s ===
+
